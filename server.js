@@ -30,12 +30,8 @@ res.json(nuevo);
 
 // READ
 
-app.get("/dinosaurios", async(req,res)=>{
-
-const datos = await Dinosaurio.find();
-
-res.json(datos);
-
+app.get("/", (req, res) => {
+    res.send("API de dinosaurios funcionando 🦖");
 });
 
 
